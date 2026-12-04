@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.local
+.trigger
+dist
+.vercel
+.env*
+.env.vercel
+!.env.example

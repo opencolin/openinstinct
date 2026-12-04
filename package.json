@@ -1,0 +1,44 @@
+{
+  "name": "openinstinct-trigger",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "trigger dev",
+    "dev:server": "tsx watch --env-file-if-exists=.env src/server/node.ts",
+    "deploy": "trigger deploy",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.113",
+    "@ai-sdk/mcp": "^2.0.109",
+    "@hono/node-server": "^2.1.11",
+    "@linqapp/sdk": "^0.88.0",
+    "@onkernel/sdk": "^0.158.0",
+    "@trigger.dev/sdk": "4.9.2",
+    "ai": "^7.0.188",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.23",
+    "pg": "^8.23.1",
+    "undici": "^8.14.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@trigger.dev/build": "4.9.2",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "^0.31.11",
+    "happy-dom": "^21.0.4",
+    "trigger.dev": "4.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@11.24.0"
+}
